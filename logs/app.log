@@ -1,0 +1,19 @@
+[INFO ] 2025-07-29 08:11:11.491 [main] Log4jDemo - This is information message
+[ERROR] 2025-07-29 08:11:11.497 [main] Log4jDemo - This is error message
+[WARN ] 2025-07-29 08:11:11.498 [main] Log4jDemo - This is warning message
+[FATAL] 2025-07-29 08:11:11.498 [main] Log4jDemo - This is fatal message
+
+[TRACE] 2025-07-29 08:12:46.153 [main] Log4jDemo - 
+ This is trace message
+[INFO ] 2025-07-29 08:12:46.157 [main] Log4jDemo - This is information message
+[ERROR] 2025-07-29 08:12:46.157 [main] Log4jDemo - This is error message
+[WARN ] 2025-07-29 08:12:46.157 [main] Log4jDemo - This is warning message
+[FATAL] 2025-07-29 08:12:46.158 [main] Log4jDemo - This is fatal message
+
+[TRACE] 2025-07-29 08:16:54.467 [main] Log4jDemo - 
+ This is trace message
+[INFO ] 2025-07-29 08:16:54.472 [main] Log4jDemo - This is information message
+[ERROR] 2025-07-29 08:16:54.472 [main] Log4jDemo - This is error message
+[WARN ] 2025-07-29 08:16:54.472 [main] Log4jDemo - This is warning message
+[FATAL] 2025-07-29 08:16:54.473 [main] Log4jDemo - This is fatal message
+
